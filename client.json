@@ -1,0 +1,1 @@
+{"client_id":"https://hadyessa.github.io/cimd-benign-hunt7/client.json","client_name":"HUNT7 Benign Notes","redirect_uris":["https://marker-page-37d969c5f6.vercel.app/oauth/callback"],"grant_types":["authorization_code"],"response_types":["code"],"token_endpoint_auth_method":"none","scope":"openid"}
